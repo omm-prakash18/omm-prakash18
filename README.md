@@ -20,6 +20,21 @@
 
 ---
 
+### ⭐ Featured Projects
+
+| Project | What it does |
+| :--- | :--- |
+| [omni-rag-engine](https://github.com/omm-prakash18/-omni-rag-engine) | Contradiction detection across sources with Corrective RAG and knowledge graphs |
+| [LLM Gateway](https://github.com/omm-prakash18/LLM-Gateway-Semantic-Caching-Proxy) | Semantic caching proxy for LLM requests |
+| [dup-question-finder](https://github.com/omm-prakash18/dup-question-finder) | Duplicate question detection with TF-IDF, XGBoost, Sentence-BERT, FAISS and FastAPI |
+| [ode-rnn-sepsis](https://github.com/omm-prakash18/ode-rnn-sepsis) | Neural ODE-RNN in PyTorch for sepsis prediction from irregular clinical time series |
+| [barrier-tft](https://github.com/omm-prakash18/barrier-tft) | Price forecasting with TFT and FinBERT, triple-barrier labels and purged CV |
+| [Physical-Wave-Simulator](https://github.com/omm-prakash18/Physical-Wave-Simulator) | Finite-difference wave solver with reflecting boundaries |
+| [jellyflow](https://github.com/omm-prakash18/jellyflow) | JSON to flowchart converter with an infinite canvas and SVG export |
+| [LeetCode-Solutions](https://github.com/omm-prakash18/LeetCode-Solutions) | C++ solutions, compile-checked in CI |
+
+---
+
 ### 🚀 Technical Path
 
 - **Machine Learning & Deep Learning**: Mastered core neural architectures (CNNs, RNNs, Transformers), classical ML algorithms, loss optimization, and predictive modeling.
