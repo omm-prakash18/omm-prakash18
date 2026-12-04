@@ -60,7 +60,7 @@
 ### 📊 GitHub Insights
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omm-prakash18&layout=compact&theme=tokyonight&hide_border=false" alt="Most Used Languages" />
+  <img src="./profile/top-langs.svg" alt="Most Used Languages" />
 </p>
 
 <p align="center">
